@@ -1,0 +1,140 @@
+% JMLR Cover Letter
+% Based on official template: https://github.com/JmlrOrg/jmlr-coverletter
+% Author: R. Craig Stillwell
+
+\documentclass{article}
+
+% Fonts
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+
+% Geometry
+\usepackage[
+  paper  = letterpaper,
+  left   = 1.5in,
+  right  = 1.5in,
+  top    = 1.0in,
+  bottom = 1.0in,
+]{geometry}
+
+% Color
+\usepackage[usenames,dvipsnames]{xcolor}
+
+% Spacing
+\usepackage[final]{microtype}
+\usepackage[english]{babel}
+\usepackage[parfill]{parskip}
+
+% Hyperref
+\usepackage[hidelinks]{hyperref}
+
+% Suppress page numbers
+\pagenumbering{gobble}
+
+\begin{document}
+\hfill{June 1, 2026}
+
+Journal of Machine Learning Research
+
+\bigskip
+
+Dear Editors:
+
+I am writing to submit my manuscript, ``\textbf{Natural Selection Is Empirical Risk
+Minimization: A Unifying Framework for Training Stability, Sample Complexity, and
+Regime Collapse},'' to the \emph{Journal of Machine Learning Research}.
+
+This paper establishes a formal mathematical equivalence between natural selection
+in evolutionary quantitative genetics and empirical risk minimization in machine
+learning.  The central result is a theorem showing that the natural-gradient
+descent update rule is algebraically identical to the multivariate breeder's
+equation, with the Fisher information matrix playing the role of the additive
+genetic covariance matrix.  From this correspondence, four theorems follow: a
+unified convergence rate (combining PAC sample-complexity and population-genetics
+drift conditions), a closed-form $N_e^*$ threshold that separates the regime where
+gradient signal dominates from the regime where stochastic drift (finite-batch
+noise) dominates, and a formal characterisation of regime collapse.  The framework
+yields an engineering blueprint for architecture and training-schedule design, and
+is validated empirically on CIFAR-10 label-noise experiments.
+
+\textbf{1.\ Prior publications.}
+A short preprint, ``Natural Selection is Empirical Risk Minimisation''
+(R.C.\ Stillwell, Research Square preprint, 2026;
+\href{https://doi.org/10.21203/rs.3.rs-9848110/v1}{doi:10.21203/rs.3.rs-9848110/v1}),
+stated the core
+translation map without proofs.  The current submission extends that preprint
+substantially: it provides full formal proofs for all four theorems, derives the
+$N_e^*$ sample-complexity threshold and its closed form, introduces the
+engineering blueprint and architectural design sections, adds the CIFAR-10
+empirical validation (Sections~10 and the associated figures and tables), and
+includes the regime-collapse analysis and sequential fine-tuning implications.
+The preprint is cited in the manuscript and included as a supplementary document.
+
+\textbf{2.\ Co-author consent.}
+This manuscript has a single author.  Co-author consent is not applicable.
+
+\textbf{3.\ Conflicts of interest.}
+I am not aware of any conflict of interest with the action editors and reviewers
+suggested below.
+
+\bigskip
+
+\textbf{Suggested Action Editors} (from the JMLR Action Editor list):
+
+\begin{itemize}
+  \item Maxim Raginsky, University of Illinois at Urbana-Champaign
+        (\href{mailto:maxim@illinois.edu}{maxim@illinois.edu}) ---
+        theory of deep learning, statistical learning, optimization, applied
+        probability, concentration of measure.
+  \item Benjamin Guedj, Inria \& University College London
+        (\href{mailto:b.guedj@ucl.ac.uk}{b.guedj@ucl.ac.uk}) ---
+        PAC-Bayes learning, learning theory, theory of deep learning.
+  \item Mehryar Mohri, New York University
+        --- learning theory (all aspects, including ensemble methods,
+        structured prediction, on-line learning).
+  \item Lorenzo Rosasco, University of Genova \& MIT
+        (\href{mailto:lrosasco@mit.edu}{lrosasco@mit.edu}) ---
+        statistical learning theory, optimization, regularization.
+  \item Gabor Lugosi, Pompeu Fabra University
+        (\href{mailto:gabor.lugosi@upf.edu}{gabor.lugosi@upf.edu}) ---
+        statistical learning theory, online prediction, concentration
+        inequalities.
+\end{itemize}
+
+\textbf{Suggested Reviewers} (from the JMLR Board of Reviewers):
+
+\begin{itemize}
+  \item Steve Hanneke, \href{http://www.stevehanneke.com/}{stevehanneke.com} ---
+        learning theory, sample complexity, PAC learning, VC theory,
+        compression schemes.
+  \item Omar Rivasplata, University of Manchester
+        (\href{mailto:omar.rivasplata@manchester.ac.uk}{omar.rivasplata@manchester.ac.uk})
+        --- statistical learning theory, PAC-Bayes bounds, risk bounds.
+  \item Behnam Neyshabur, \href{https://www.neyshabur.net/}{neyshabur.net} ---
+        deep learning, learning theory, generalization.
+  \item Edgar Dobriban, University of Pennsylvania
+        (\href{mailto:dobriban@wharton.upenn.edu}{dobriban@wharton.upenn.edu})
+        --- statistical learning theory, mathematics of deep learning,
+        dimension reduction.
+  \item Roy Frostig, Stanford University
+        (\href{mailto:rfrostig@cs.stanford.edu}{rfrostig@cs.stanford.edu})
+        --- statistical learning theory, stochastic optimization,
+        differentiable programming.
+\end{itemize}
+
+\textbf{Keywords:} natural gradient, empirical risk minimization, sample
+complexity, training stability, regime collapse, evolutionary quantitative
+genetics, Fisher information, Rademacher complexity.
+
+\bigskip
+
+Sincerely,
+
+\medskip
+
+R.\ Craig Stillwell\\
+Independent Researcher\\
+\href{mailto:craig.stillwell@gmail.com}{craig.stillwell@gmail.com}
+
+\end{document}

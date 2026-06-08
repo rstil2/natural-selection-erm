@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+
+# CIFAR-10 data (download via torchvision)
+data/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Compiled PDFs (paper + cover letter)
+stillwell2026_natural_selection_erm.pdf
+stillwell2026_coverletter.pdf
+
+# Non-paper documents
+*.docx
+Commercial_Roadmap_EvoML.md
+outreach/
+Technical_Perspective_NaturalSelection_ERM.md
+Technical_Perspective_NaturalSelection_ERM.pdf
